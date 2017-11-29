@@ -19,7 +19,7 @@ Trudno jest oszacować ilość godzin, które będę musiał poświęcić na wyp
 
 Jako pierwszy kamień milowy projektu uznaje znalezienie dobrego sposobu wpisywania tekstu w odpowiednie miejsce z innego niż standardowego wejścia.
 
-Połączenie tej funkcji z SARMATĄ poskutkuje powstaniem funkcjonalnej aplikacji, co będzie drugim milestonem
+Połączenie tej funkcji z SARMATĄ poskutkuje powstaniem funkcjonalnej aplikacji, co będzie drugim "milestonem".
 
 # 5. Analiza SWOT
 Mocne strony:
