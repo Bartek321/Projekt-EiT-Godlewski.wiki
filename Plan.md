@@ -1,7 +1,7 @@
-1. Wstęp
+# 1. Wstęp
 Projekt zakłada wykonanie aplikacji na PC z wykorzystaniem systemu SARMATA. Aplikacja ma pozwalać wprowadzać tekst do dowolnego programu za pomocą mowy. Dodatkowo aplikacja powinna wprowadzać znaki interpunkcyjne i posiadać możliwość kasowania wprowadzonego tekstu.
 
-2. Efekt 
+# 2. Efekt 
 Efektem projektu ma być działająca aplikacja jak i zdobycie doświadczenia w programowaniu i rozwiązywaniu problemów.
 
 3. Po co?
