@@ -21,13 +21,16 @@ Trudno jest oszacować ilość godzin, które będę musiał poświęcić na wyp
 Mocne strony:
 
 * umiejętność programowania w C++
+
 Słabe strony:
 
 * brak znajomości działania systemu SARMATA
 * praca w pojedynkę
+
 Szanse:
 
 * projekt okaże się bardzo ciekawy, co zmotywuje do pracy
+
 Zagrożenia:
 
 * natłok innych zadań ograniczy możliwy czas poświęcony na rozwój projektu
