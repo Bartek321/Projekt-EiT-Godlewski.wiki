@@ -4,10 +4,10 @@ Projekt zakłada wykonanie aplikacji na PC z wykorzystaniem systemu SARMATA. Apl
 # 2. Efekt 
 Efektem projektu ma być działająca aplikacja jak i zdobycie doświadczenia w programowaniu i rozwiązywaniu problemów.
 
-3. Po co?
+# 3. Po co?
 Stworzenie aplikacji, która może mieć praktyczne zastosowania. Zdobycie doświadczenia.
 
-4. Plan projektu
+# 4. Plan projektu
 * 	Nauka obsługi systemu SARMATA
 * 	Opracowanie sposobu na wklejenie tekstu w dowolnym miejscu
 * 	Stworzenie aplikacji obsługującej komunikację z SARMATĄ
@@ -17,7 +17,7 @@ Stworzenie aplikacji, która może mieć praktyczne zastosowania. Zdobycie dośw
 Zasoby jakimi dysponuje to czas poświęcony przeze mnie na rozwój projektu. Całość projektu musi zostać wykonana do końca semestru. 
 Trudno jest oszacować ilość godzin, które będę musiał poświęcić na wypełnienie kolejnych punktów, ponieważ nie wiem jak bardzo problematyczne będzie dla mnie znalezienie rozwiązań napotkanych problemów.
 
-5. Analiza SWOT
+# 5. Analiza SWOT
 Mocne strony:
 -umiejętność programowania w C++
 Słabe strony:
