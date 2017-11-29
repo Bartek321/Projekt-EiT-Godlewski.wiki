@@ -8,11 +8,11 @@ Efektem projektu ma być działająca aplikacja jak i zdobycie doświadczenia w 
 Stworzenie aplikacji, która może mieć praktyczne zastosowania. Zdobycie doświadczenia.
 
 4. Plan projektu
-•	Nauka obsługi systemu SARMATA
-•	Opracowanie sposobu na wklejenie tekstu w dowolnym miejscu
-•	Stworzenie aplikacji obsługującej komunikację z SARMATĄ
-•	Zaimplementowanie funkcji wklejania tekstu do aplikacji
-•	Dodanie funkcji kasowania tekstu i automatycznej interpunkcji
+* 	Nauka obsługi systemu SARMATA
+* 	Opracowanie sposobu na wklejenie tekstu w dowolnym miejscu
+* 	Stworzenie aplikacji obsługującej komunikację z SARMATĄ
+* 	Zaimplementowanie funkcji wklejania tekstu do aplikacji
+* 	Dodanie funkcji kasowania tekstu i automatycznej interpunkcji
 
 Zasoby jakimi dysponuje to czas poświęcony przeze mnie na rozwój projektu. Całość projektu musi zostać wykonana do końca semestru. 
 Trudno jest oszacować ilość godzin, które będę musiał poświęcić na wypełnienie kolejnych punktów, ponieważ nie wiem jak bardzo problematyczne będzie dla mnie znalezienie rozwiązań napotkanych problemów.
