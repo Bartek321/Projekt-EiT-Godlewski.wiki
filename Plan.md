@@ -17,6 +17,10 @@ Stworzenie aplikacji, która może mieć praktyczne zastosowania. Zdobycie dośw
 Zasoby jakimi dysponuje to czas poświęcony przeze mnie na rozwój projektu. Całość projektu musi zostać wykonana do końca semestru. 
 Trudno jest oszacować ilość godzin, które będę musiał poświęcić na wypełnienie kolejnych punktów, ponieważ nie wiem jak bardzo problematyczne będzie dla mnie znalezienie rozwiązań napotkanych problemów.
 
+Jako pierwszy kamień milowy projektu uznaje znalezienie dobrego sposobu wpisywania tekstu w odpowiednie miejsce z innego niż standardowego wejścia.
+
+Połączenie tej funkcji z SARMATĄ poskutkuje powstaniem funkcjonalnej aplikacji, co będzie drugim milestonem
+
 # 5. Analiza SWOT
 Mocne strony:
 
