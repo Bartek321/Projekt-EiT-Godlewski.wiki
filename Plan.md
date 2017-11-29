@@ -19,16 +19,20 @@ Trudno jest oszacować ilość godzin, które będę musiał poświęcić na wyp
 
 # 5. Analiza SWOT
 Mocne strony:
--umiejętność programowania w C++
+
+* umiejętność programowania w C++
 Słabe strony:
--brak znajomości działania systemu SARMATA
--praca w pojedynkę
+
+* brak znajomości działania systemu SARMATA
+* praca w pojedynkę
 Szanse:
--projekt okaże się bardzo ciekawy, co zmotywuje do pracy
+
+* projekt okaże się bardzo ciekawy, co zmotywuje do pracy
 Zagrożenia:
--natłok innych zadań ograniczy możliwy czas poświęcony na rozwój projektu
--SARMATA nie będzie działać prawidłowo
--funkcjonalność może okazać się bardzo trudna do zaimplementowania
+
+* natłok innych zadań ograniczy możliwy czas poświęcony na rozwój projektu
+* SARMATA nie będzie działać prawidłowo
+* funkcjonalność może okazać się bardzo trudna do zaimplementowania
 
 Umiejętność programowania powinna pomóc w szybszym rozwoju projektu.
 Praca w pojedynkę zwiększa ilość czasu potrzebnego do pracy nad projektem.
