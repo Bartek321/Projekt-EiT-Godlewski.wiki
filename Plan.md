@@ -1,27 +1,41 @@
 # 1. Wstęp
+•	Efekt
+
 Projekt zakłada wykonanie aplikacji na PC z wykorzystaniem systemu SARMATA. Aplikacja ma pozwalać wprowadzać tekst do dowolnego programu za pomocą mowy. Dodatkowo aplikacja powinna wprowadzać znaki interpunkcyjne i posiadać możliwość kasowania wprowadzonego tekstu.
 
-# 2. Efekt 
-Efektem projektu ma być działająca aplikacja jak i zdobycie doświadczenia w programowaniu i rozwiązywaniu problemów.
+•	Po co?
 
-# 3. Po co?
-Stworzenie aplikacji, która może mieć praktyczne zastosowania. Zdobycie doświadczenia.
+Zdobycie wiedzy i doświadczenie z zakresu programowania, implementacji rozpoznawania mowy i realizacji projektów. 
+# 2. Ogólny plan projektu
 
-# 4. Plan projektu
-* 	Nauka obsługi systemu SARMATA
-* 	Opracowanie sposobu na wklejenie tekstu w dowolnym miejscu
-* 	Stworzenie aplikacji obsługującej komunikację z SARMATĄ
-* 	Zaimplementowanie funkcji wklejania tekstu do aplikacji
+*	Ustalenie używanych technologii i bibliotek
+* 	Stworzenie obsługi komunikacji z SARMATĄ
+* 	Zaimplementowanie funkcji wklejania tekstu
 * 	Dodanie funkcji kasowania tekstu i automatycznej interpunkcji
 
-Zasoby jakimi dysponuje to czas poświęcony przeze mnie na rozwój projektu. Całość projektu musi zostać wykonana do końca semestru. 
+Zasoby jakimi dysponuje to czas poświęcony przeze mnie na rozwój projektu.
+
+Czas jakim dysponuję ograniczony jest innymi obowiązkami.
+
+Całość projektu musi zostać wykonana do końca semestru. 
+
 Trudno jest oszacować ilość godzin, które będę musiał poświęcić na wypełnienie kolejnych punktów, ponieważ nie wiem jak bardzo problematyczne będzie dla mnie znalezienie rozwiązań napotkanych problemów.
 
-Jako pierwszy kamień milowy projektu uznaje znalezienie dobrego sposobu wpisywania tekstu w odpowiednie miejsce z innego niż standardowego wejścia.
+1. Kamień milowy - do 19.12.17 - znalezienie dobrego sposobu wpisywania tekstu w odpowiednie miejsce z innego niż standardowego wejścia. Możliwość wykorzystania SARMATY w projekcie.
 
-Połączenie tej funkcji z SARMATĄ poskutkuje powstaniem funkcjonalnej aplikacji, co będzie drugim "milestonem".
+2. Kamień milowy - 03.01.18 - udane stworzenie działającej aplikacji. Możliwość podjęcia pracy nad dodatkowymi funkcjami.
 
-# 5. Analiza SWOT
+3. Kamień milowy - 17.01.18 - w pełni działająca aplikacja. Możliwość oddania projektu.
+
+# 3 Narzędzia i stosowane technologie.
+
+Język: do ustalenia, prawdopodobnie C++ lub Java.
+
+Środowisko: Visual C++ lub Eclipse. 
+
+Zewnętrzne biblioteki: SARMATA, możliwie jeszcze inne, nie ustalone.
+
+# 4. Analiza SWOT
 Mocne strony:
 
 * umiejętność programowania w C++
