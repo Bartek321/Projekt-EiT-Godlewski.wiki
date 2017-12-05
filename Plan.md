@@ -5,7 +5,8 @@ Projekt zakłada wykonanie aplikacji na PC z wykorzystaniem systemu SARMATA. Apl
 
 •	Po co?
 
-Zdobycie wiedzy i doświadczenie z zakresu programowania, implementacji rozpoznawania mowy i realizacji projektów. 
+Zdobycie wiedzy i doświadczenie z zakresu programowania, implementacji rozpoznawania mowy i realizacji projektów. Zaliczenie przedmiotu.
+
 # 2. Ogólny plan projektu
 
 *	Ustalenie używanych technologii i bibliotek
