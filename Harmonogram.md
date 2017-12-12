@@ -1,7 +1,7 @@
-Termin wykonania: 12.12.17 
+Termin wykonania: 13.12.17 
 * Ustalenie używanych narzędzi i technologii.
 
-19.12.17 
+20.12.17 
 * Nauka obsługi systemu SARMATA.
 * Opracowanie sposobu na wklejanie tekstu w dowolnym miejscu.
 
